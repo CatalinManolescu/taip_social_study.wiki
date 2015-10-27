@@ -19,6 +19,9 @@ http://searchbusinessanalytics.techtarget.com/feature/Social-media-analytics-too
 http://www.joe.org/joe/2011december/rb7.php
 
 https://books.google.ro/books?id=1_JGAwAAQBAJ&pg=PA222&lpg=PA222&dq=metaheuristics+in+social+networks&source=bl&ots=U5H5orTp4n&sig=333Lr_NeknwIeVxksgO_2BIvKTw&hl=ro&sa=X&ved=0CFkQ6AEwB2oVChMI3pGy8P_hyAIVyzsaCh0kfA0k#v=onepage&q=metaheuristics%20in%20social%20networks&f=false
+    
 https://books.google.ro/books?id=l-acEfdFZ1MC&pg=PA164&lpg=PA164&dq=metaheuristics+in+social+networks&source=bl&ots=1JevyPxbbv&sig=VOar59gkHJaI0-kgyJX2xvk_aMI&hl=ro&sa=X&ved=0CDAQ6AEwAzgUahUKEwievN3JgOLIAhXEXRoKHe7zDnU#v=onepage&q=metaheuristics%20in%20social%20networks&f=false
+    
 http://www.academia.edu/8456920/Improving_Link_Prediction_in_Social_Network_with_Population-Based_Metaheuristics_Algorithm
+    
 http://www.ijcna.org/Manuscripts%5CVolume-2%5CIssue-1%5CVol-2-issue-1-M-02.pdf
