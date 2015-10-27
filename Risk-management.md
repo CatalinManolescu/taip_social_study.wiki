@@ -5,13 +5,16 @@
 *	the high number of the team members
 *	the fact that the members belong to different Master specializations, thing that gives them the opportunity to cover more development areas
 *	the project's theme - a topical issue targeted by many of today's social research
+     
 **The weaknesses are:**
 *	the busy schedule of the members that reduces the amount of time invested for project
 *	the possibility to receive different demands from each coordinating professor
+     
 **The opportunities are:**
 *	the skills improvement regarding teamwork, project management, software engineering and social research
 *	the study of new technologies
 *	the opportunity for each member to investigate issues of his areas of interest
+     
 **The risks are:**
 *	the lack of availability of one or more members that could lead to delays on project's delivery
 	Strategies:
