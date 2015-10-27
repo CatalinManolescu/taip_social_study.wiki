@@ -1,4 +1,4 @@
-Risk Management
+**Risk Management**
 
 	The project involves a set of strengths, weaknesses, opportunities and risks that the team could come across during the development process.
 The strenghts are:
@@ -15,9 +15,9 @@ The opportunities are:
 The risks are:
 *	the lack of availability of one or more members that could lead to delays on project's delivery
 	Strategies:
-		- online meetings
-		- discusses during the classes
-		- tasks distribution
+		* online meetings
+		* discusses during the classes
+		* tasks distribution
 *	the potential need for software licence
 	Strategies:
 		- the usage of trial versions
