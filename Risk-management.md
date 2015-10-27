@@ -18,9 +18,10 @@
 **The risks are:**
 *	the lack of availability of one or more members that could lead to delays on project's delivery
 	Strategies:
-		1.  online meetings
-		2. discusses during the classes
-		3. tasks distribution
+		    
+    1.  online meetings
+    2. discusses during the classes
+    3. tasks distribution
 *	the potential need for software licence
 	Strategies:
 		1. the usage of trial versions
