@@ -12,7 +12,7 @@ Each document is scored  for sentiment based on the keyword you provide.
 Add influence & sentiment scoring quickly and easily to your own tools.
 Analyze any web document – does not have to be a social media source.
 
-**Resouces**
+**Resources**
 
 http://searchbusinessanalytics.techtarget.com/feature/Social-media-analytics-tools-offer-customer-insights-but-care-needed
 
