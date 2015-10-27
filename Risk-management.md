@@ -24,12 +24,16 @@
     3. tasks distribution
 *	the potential need for software licence
 	Strategies:
-		1. the usage of trial versions
+		    
+1. the usage of trial versions
 *	some demands that come from different professors could not match the main goals of the project
 *	the fact that the team can not estimate from the beginning the complexity of the project
 *	the possibility that project could not be fininshed until the deadline
 	Strategies:
-		1. project's division into multiple modules
+    
+ 		1. project's division into multiple modules
+    
 		2. incremental development
+    
 		3. the prioritization of the functionalities
 *	the high difficulty of the necessary technologies, thing that could lead to big obstacles and even deadlocks as far as the projects is concerned
