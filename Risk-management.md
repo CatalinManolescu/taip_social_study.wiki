@@ -1,11 +1,10 @@
-
 Risk Management
 
 	The project involves a set of strengths, weaknesses, opportunities and risks that the team could come across during the development process.
 The strenghts are:
-⦁	the high number of the team members
-⦁	the fact that the members belong to different Master specializations, thing that gives them the opportunity to cover more development areas
-⦁	the project's theme - a topical issue targeted by many of today's social research
+*	the high number of the team members
+*	the fact that the members belong to different Master specializations, thing that gives them the opportunity to cover more development areas
+*	the project's theme - a topical issue targeted by many of today's social research
 The weaknesses are:
 ⦁	the busy schedule of the members that reduces the amount of time invested for project
 ⦁	the possibility to receive different demands from each coordinating professor
