@@ -1,4 +1,4 @@
-# COMPATIBILITY MATCHING team
+# "Compatibility matching" team
 ***
 
 ## Members:
