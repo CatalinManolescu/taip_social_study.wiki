@@ -1,4 +1,4 @@
-# Compatibility matching team
+# COMPATIBILITY MATCHING team
 ***
 
 ## Members:
