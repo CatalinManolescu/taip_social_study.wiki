@@ -16,9 +16,9 @@
 * After pressing the login button, the user is redirected to the main application page
 
 **Possible problems:**
--> wrong password or username/email
--> someone is already logged in into that account
--> user is not registered
+* wrong password or username/email
+* someone is already logged in into that account
+* user is not registered
 
 ### Bad authentication
 * The user accesses the application
