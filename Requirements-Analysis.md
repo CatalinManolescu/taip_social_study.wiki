@@ -11,3 +11,5 @@ The aim of this project is to create an application that will be capable to reco
 * The messaging module, that will allow the users to interact each others
 * The front-end, that will be the main window between the user and the application
 * A set of features that will compose the user's profile
+
+### Use-case scenarios
